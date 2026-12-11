@@ -1,4 +1,4 @@
-# vinaygupta82-
+# vinaygupta82
 AI-Native Builder &amp; Product Engineer | Shipping full-stack AI applications, MCP integrations, and automated workflows with Claude, GPT, and Lovable.dev.
 ### Hi, I'm Vinay Gupta 👋
 **AI-Native Builder & Product Engineer** | Shipping full-stack AI applications, MCP integrations, and automated workflows using **Claude, GPT, and Lovable.dev**.
